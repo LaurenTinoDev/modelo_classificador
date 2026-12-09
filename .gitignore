@@ -1,0 +1,12 @@
+# Ignora tudo na pasta por padrão
+*
+
+# Libera apenas os arquivos da demonstração
+!.gitignore
+!requirements.txt
+!app.py
+!treinar_modelo.py
+!modelo_abc_svm.joblib
+!Resultado_final_com_previsao_svm_revisado.xlsx
+!.streamlit/
+!.streamlit/config.toml
